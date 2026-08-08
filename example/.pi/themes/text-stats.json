@@ -1,0 +1,10 @@
+{
+  "name": "text-stats",
+  "description": "Hot-reloadable theme. Edit a color, run /reload, watch it change live.",
+  "colors": {
+    "primary": "#8ec07c",
+    "accent": "#fabd2f",
+    "muted": "#928374",
+    "error": "#fb4934"
+  }
+}

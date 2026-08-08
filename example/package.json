@@ -1,0 +1,13 @@
+{
+  "name": "text-stats",
+  "version": "0.1.0",
+  "description": "Tiny word/character counter used to drive pi during the workshop.",
+  "type": "module",
+  "bin": {
+    "stats": "src/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node src/cli.js"
+  }
+}
